@@ -1,0 +1,23 @@
+print("1 addition")
+print("2 subtraction")
+print("3 multiplecation")
+print("4 division")
+
+choice=int(input("enter your chioce :"))
+num1=int(input("enter your first number"))
+num2=int(input("enter your second number: "))
+
+if choice==1:
+   c=(num1+num2)
+   print("addition of two number",c)
+elif choice==2:
+  c=(num1-num2)
+  print("subtraction of two number",c)
+elif choice==3:
+   c=(num1*num2)
+   print("multiplecation of two number",c)
+elif choice==4:
+   c=(num1/num2)
+   print("division of two number",c)
+else:
+   print("not invaid ")
